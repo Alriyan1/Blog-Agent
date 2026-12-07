@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain_core
+pydantic
+langchain_ollama
+streamlit
+uvicorn
+fastapi
+langchain_openai
