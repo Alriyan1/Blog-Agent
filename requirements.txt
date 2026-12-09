@@ -2,7 +2,7 @@ langchain
 langgraph
 langchain_core
 pydantic
-langchain_ollama
+langchain_community
 streamlit
 uvicorn
 fastapi
