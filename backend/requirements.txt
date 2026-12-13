@@ -7,3 +7,4 @@ streamlit
 uvicorn
 fastapi
 langchain_openai
+google
